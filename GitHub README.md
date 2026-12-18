@@ -1,4 +1,4 @@
-# 🛒 Brazilian E-Commerce Executive Report (Power BI)
+# 🛒 Sales Report of Retail Store (Power BI)
 
 An end-to-end Business Intelligence solution analyzing **99K+ orders** and **$15.84M in revenue** across Brazil. Designed as a 4-page executive report to diagnose revenue drivers, quantify the customer satisfaction cost of delivery delays, evaluate regional concentration, and analyze installment payment behavior.
 
@@ -55,7 +55,7 @@ An end-to-end Business Intelligence solution analyzing **99K+ orders** and **$15
 ## 📂 Repository Structure
 
 ```text
-Ecommerce-PowerBI-Report/
+Sales Report-PowerBI-Report/
 ├── README.md                          # Project documentation & business insights
 ├── Olist_Executive_Report.pbix     # Complete Power BI report file
 ├── dax_measures.md                    # Reference of all custom DAX formulas
